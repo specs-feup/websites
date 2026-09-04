@@ -49,11 +49,14 @@ function build_related_tools_code() {
 
   $toolsCode =
     $toolsCode +
-    '<a href="http://specs.fe.up.pt" class="aux-link"><img src="https://specs.fe.up.pt/img/SPeCS-logo.png" alt="SPeCS" /></a>';
+    '<a href="https://specs.fe.up.pt" class="aux-link"><img src="https://specs.fe.up.pt/img/SPeCS-logo.png" alt="SPeCS" /></a>';
   $toolsCode =
     $toolsCode +
-    '<a href="https://sigarra.up.pt/feup" class="aux-link"><img src="feup-logo.png" alt="FEUP" /></a>';
-
+    '<a href="https://www.up.pt/feup/en/" class="aux-link"><img src="feup-logo.png" alt="FEUP" /></a>';
+  $toolsCode =
+    $toolsCode +
+    '<a href="https://www.inesctec.pt/en" class="aux-link"><img src="https://specs.fe.up.pt/tools/common/INESCTEC.png" alt="FEUP" /></a>';
+    
   return $toolsCode;
 }
 
