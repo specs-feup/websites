@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@specs-feup/clava": "file:../../unreleased/clava-4.0.0-unreleased.tgz",
+    "@specs-feup/lara": "file:../../unreleased/lara-4.0.0-unreleased.tgz"
+  },
+  "overrides": {
+    "@specs-feup/lara": "$@specs-feup/lara"
+  }
+}

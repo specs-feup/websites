@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@specs-feup/metafor": "file:../../unreleased/metafor-22.2.3-unreleased.tgz"
+  }
+}
