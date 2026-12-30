@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" style="--tool: {{color}}; --on-tool: {{onColor}}">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<meta name="theme-color" content="{{color}}">
+<meta name="description" content="Try {{name}}, a {{language}} source-to-source compiler, in the browser.">
+<title>{{name}} online</title>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="{{build}}/main.css">
+
+<div id="loading" role="dialog" aria-modal="true" aria-labelledby="loading-title">
+  <div>
+    <h1 id="loading-title">Loading {{name}}</h1>
+    <output>0%</output>
+    <div role="progressbar" aria-labelledby="loading-title" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+  </div>
+</div>
+
+<div id="app" data-pane="source" inert>
+  <header>
+    <nav aria-label="Tools">{{tabs}}</nav>
+    <div id="options"></div>
+    <button id="run" title="Ctrl+Enter or ⌘+Enter" disabled>Run</button>
+  </header>
+
+  <main id="panes">
+    <section class="source">
+      <div class="bar">
+        <h2>{{language}} source</h2>
+        <select id="examples" aria-label="Examples"><option disabled selected>Examples</option></select>
+        <label class="button">Open file<input type="file" id="source-file"></label>
+      </div>
+      <div id="source-editor" class="editor"></div>
+    </section>
+    <section class="script">
+      <div class="bar">
+        <h2>Script</h2>
+        <label class="button">Open file<input type="file" id="script-file" accept=".js,.mjs"></label>
+      </div>
+      <div id="script-editor" class="editor"></div>
+    </section>
+    <section class="woven">
+      <div class="bar">
+        <h2>Woven code</h2>
+        <select id="woven-files" aria-label="Woven files" hidden></select>
+        <button id="download" hidden>Download</button>
+      </div>
+      <div id="woven-editor" class="editor"></div>
+    </section>
+    <section class="console">
+      <div class="bar"><h2>Console</h2></div>
+      <pre id="console-text" tabindex="0"></pre>
+    </section>
+    <div role="separator" aria-orientation="vertical" aria-label="Width of the source and script" aria-valuenow="50" tabindex="0"></div>
+    <div role="separator" aria-orientation="horizontal" aria-label="Height of the source and woven code" aria-valuenow="60" tabindex="0"></div>
+  </main>
+
+  <fieldset id="pane-tabs">
+    <legend>Show</legend>
+    <label><input type="radio" name="pane" value="source" checked>Source</label>
+    <label><input type="radio" name="pane" value="script">Script</label>
+    <label><input type="radio" name="pane" value="woven">Woven</label>
+    <label><input type="radio" name="pane" value="console">Console</label>
+  </fieldset>
+
+  <footer>
+    <span id="status" role="status">Loading</span>
+    <span class="links">
+      <a href="https://www.npmjs.com/package/@specs-feup/{{id}}">{{name}} {{version}}</a>
+      <a href="https://specs-feup.github.io/modules/_specs-feup_{{id}}.Joinpoints.html">Join points</a>
+      <a href="https://specs-feup.github.io/modules/_specs-feup_{{id}}.html">API</a>
+      <a href="https://github.com/specs-feup/{{id}}">GitHub</a>
+      <a href="https://cheerpj.com">Built with CheerpJ</a>
+    </span>
+    <button id="open-about">About</button>
+  </footer>
+</div>
+
+<dialog id="about" aria-labelledby="about-title">
+  <form method="dialog"><button>Close</button></form>
+  <h1 id="about-title">{{name}} {{version}}</h1>
+  {{about}}
+  <p class="about-links">
+    <a href="https://www.npmjs.com/package/@specs-feup/{{id}}">Install from npm</a>
+    <a href="https://specs-feup.github.io/modules/_specs-feup_{{id}}.Joinpoints.html">Join points</a>
+    <a href="https://specs-feup.github.io/modules/_specs-feup_{{id}}.html">API</a>
+    <a href="https://github.com/specs-feup/{{id}}">GitHub</a>
+    <a href="https://cheerpj.com">Built with CheerpJ</a>
+  </p>
+  <p>Everything runs in your browser. Your code is not sent anywhere.</p>
+  <p>Contact: João Bispo, <a href="mailto:jbispo@fe.up.pt?subject={{name}}">jbispo@fe.up.pt</a></p>
+  <div class="partners">
+    <a href="https://specs.fe.up.pt"><img src="{{build}}/specs.png" alt="SPeCS" height="48"></a>
+    <a href="https://www.up.pt/feup/en/"><img src="{{build}}/feup.png" alt="Faculty of Engineering of the University of Porto" height="48"></a>
+    <a href="https://www.inesctec.pt/en"><img src="{{build}}/inesctec.png" alt="INESC TEC" height="48"></a>
+  </div>
+</dialog>
+
+<script src="https://cjrtnc.leaningtech.com/{{cheerpj}}/loader.js"></script>
+<!-- Right after an update, a host can serve this page a moment before its scripts -->
+<script type="module" src="{{build}}/main.js" onerror="setTimeout(() => location.reload(), 3000)"></script>
+</html>

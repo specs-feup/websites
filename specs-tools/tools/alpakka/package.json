@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@specs-feup/alpakka": "1.3.2"
+  }
+}

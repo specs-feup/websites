@@ -1,0 +1,38 @@
+{
+  "name": "specs-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.ts",
+    "dev": "node serve.ts",
+    "test": "node test.ts",
+    "check": "tsc",
+    "update-tool": "node update.ts",
+    "deploy": "node deploy.ts"
+  },
+  "devDependencies": {
+    "@codemirror/lang-cpp": "6.0.3",
+    "@codemirror/lang-java": "6.0.3",
+    "@codemirror/lang-javascript": "6.2.5",
+    "@codemirror/language": "6.13.1",
+    "@codemirror/legacy-modes": "6.5.5",
+    "@codemirror/state": "6.7.6",
+    "@codemirror/view": "6.44.5",
+    "@fontsource/commit-mono": "6.0.1",
+    "@fontsource/lato": "6.0.1",
+    "@lezer/highlight": "1.2.5",
+    "@types/node": "26.6.12",
+    "@types/picomatch": "4.0.3",
+    "assert": "2.1.0",
+    "codemirror": "6.0.2",
+    "es-module-lexer": "3.0.6",
+    "esbuild": "0.28.2",
+    "events": "3.3.0",
+    "node-inspect-extracted": "3.3.6",
+    "path-browserify": "1.0.1",
+    "picomatch": "4.0.7",
+    "playwright-core": "1.66.1",
+    "typescript": "7.1.2",
+    "util": "0.12.5"
+  }
+}

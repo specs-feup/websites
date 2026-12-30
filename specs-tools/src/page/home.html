@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPeCS source-to-source compilers</title>
+<style>
+  @font-face { font-family: Lato; src: url("lato.woff2"); }
+  :root { color-scheme: light dark; font: 17px/1.4 Lato, system-ui, sans-serif; }
+  body { margin: 0; min-height: 100dvh; display: grid; grid-template-rows: auto 1fr; }
+  h1 { margin: 0; padding: 20px 24px; font-size: 20px; }
+  main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 50%), 1fr)); }
+  main a { display: flex; flex-direction: column; justify-content: end; min-height: 180px; padding: 24px; text-decoration: none; background: var(--tool); color: var(--on-tool); }
+  main a:is(:hover, :focus-visible) b { text-decoration: underline; text-underline-offset: 5px; }
+  main a:focus-visible { outline: 3px solid var(--on-tool); outline-offset: -8px; }
+  svg { width: 72px; margin-bottom: auto; }
+  b { font-size: 30px; }
+  h1, b { font-synthesis: none; font-weight: 400; }
+</style>
+<h1>SPeCS source-to-source compilers</h1>
+<main>{{tools}}</main>
+</html>
